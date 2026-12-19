@@ -1,0 +1,2 @@
+{ "name": "jarvis", "version-string": "0.2.0",
+  "dependencies": ["boost-asio", "boost-beast", "openssl", "sqlite3", "nlohmann-json"] }
